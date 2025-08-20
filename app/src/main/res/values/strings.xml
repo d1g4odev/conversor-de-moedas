@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Conversor de Moedas</string>
+    
+    <string-array name="currencies">
+        <item>USD - Dólar Americano</item>
+        <item>EUR - Euro</item>
+        <item>BRL - Real Brasileiro</item>
+        <item>GBP - Libra Esterlina</item>
+        <item>JPY - Iene Japonês</item>
+        <item>CAD - Dólar Canadense</item>
+        <item>AUD - Dólar Australiano</item>
+        <item>CHF - Franco Suíço</item>
+    </string-array>
+    
+    <string-array name="currency_codes">
+        <item>USD</item>
+        <item>EUR</item>
+        <item>BRL</item>
+        <item>GBP</item>
+        <item>JPY</item>
+        <item>CAD</item>
+        <item>AUD</item>
+        <item>CHF</item>
+    </string-array>
+</resources>
